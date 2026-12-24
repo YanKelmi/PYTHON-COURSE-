@@ -2,5 +2,4 @@ print('Hello, World!')
 nome = input ('Seu nome e ?')
 idade= input ('Sua idade e ?')
 peso= input ('Seu peso e ?')
-print (nome,idade,peso)
- 
+print(f'Seu nome e {nome}, sua idade e {idade} e voce tem um peso de {peso}')
